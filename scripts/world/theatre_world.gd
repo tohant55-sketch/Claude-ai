@@ -1118,3 +1118,9 @@ func apply_quality(q: int) -> void:
 		var particles := p as CPUParticles3D
 		if is_instance_valid(particles):
 			particles.emitting = quality >= 1
+	# Тени декоративных ламп — только на «Высоком» и выше (экономия под слабые GPU).
+	for f in flicker_lights:
+		var entry: Dictionary = f
+		var light := entry["light"] as Light3D
+		if is_instance_valid(light):
+			light.shadow_enabled = quality >= 2
