@@ -1,0 +1,18 @@
+# Godot 4+
+.godot/
+android/
+*.translation
+export.cfg
+export_presets.cfg.bak
+
+# Сборки (создаются скриптами/CI, не хранятся в git)
+build/
+screenshots/
+*.exe
+*.pck
+
+# Кэш и временные файлы
+.DS_Store
+Thumbs.db
+*.tmp
+/tmp/
